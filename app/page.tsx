@@ -19,6 +19,12 @@ export default function Page() {
       <SiteHeader />
       <main id="main">
         <Hero />
+        <nav aria-label="Portfolio resources" className="flex flex-wrap justify-center gap-x-8 gap-y-2 bg-forest px-4 py-4 text-forest-foreground">
+          <a className="py-3 underline underline-offset-4" href="/photography.html">Photography</a>
+          <a className="py-3 underline underline-offset-4" href="/blog.html">Marketing blog</a>
+          <a className="py-3 underline underline-offset-4" href="/Haider-Ghazala.pdf" download>Download résumé</a>
+          <a className="py-3 underline underline-offset-4" lang="ar" href="/ar.html">العربية</a>
+        </nav>
         <About />
         <FeaturedWork />
         <SupportingProjects />
