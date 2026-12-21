@@ -68,6 +68,8 @@ export const featuredProjects: FeaturedProject[] = [
 ]
 
 export const supportingProjects = [
+  {name:'Coffee & π',label:'Website & Digital Communications Manager',description:'I manage website updates and the café’s Google Business Profile, keeping local listings current and responding to customer reviews.'},
+  {name:'Visible Owl',label:'Social media management',description:'My current focus is developing a LinkedIn content strategy for Visible Owl and planning how to measure audience engagement.'},
   {
     name: 'charity: water',
     label: 'ASU Global Career Accelerator training project',

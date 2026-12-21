@@ -111,3 +111,11 @@
     }
   }
 }
+
+@media(max-width: 767px){
+ main, footer {overflow-wrap:anywhere}
+ main h1 {font-size:clamp(3rem,15vw,6rem)}
+ main h2:not(#brands) {font-size:clamp(2rem,8vw,3.5rem)}
+ header button, header nav a {min-height:44px}
+ section {scroll-margin-top:5rem}
+}
