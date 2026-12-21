@@ -24,7 +24,7 @@ function ProjectMeta({ project, tone = 'light' }: { project: FeaturedProject; to
         )}
       >
         <span className="sr-only">Project {project.number}: </span>
-        {project.org}
+        <span id={project.org.toLowerCase().replace(/[^a-z]+/g,'-')} style={{scrollMarginTop:'7rem'}}>{project.org}</span>
       </h3>
       <p
         className={cn(
@@ -176,3 +176,4 @@ export function FeaturedWork() {
     </section>
   )
 }
+

@@ -36,7 +36,7 @@ export function SupportingProjects() {
         <ul className="mt-12 grid border-t border-primary/15 sm:grid-cols-2">
           {supportingProjects.map((project, i) => (
             <li
-              key={project.name}
+              key={project.name} id={project.name.toLowerCase().replace(/[^a-z]+/g,'-')} style={{scrollMarginTop:'6rem'}}
               className="border-b border-primary/15 sm:odd:border-r sm:odd:pr-8 sm:even:pl-8"
             >
               <Reveal delay={(i % 2) * 90} className="py-8">
