@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: 'Haider Ghazala — Communications & Digital Marketing',
   description:
     'Portfolio of Haider Ghazala, a bilingual (Arabic–English) communications and digital marketing professional working across storytelling, graphic design, media production, and practical AI.',
-  alternates: {canonical:'https://www.ghazalas.com/',languages:{en:'https://www.ghazalas.com/',ar:'https://www.ghazalas.com/ar.html'}},
+  alternates: {canonical:'https://www.ghazalas.com/'},
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },

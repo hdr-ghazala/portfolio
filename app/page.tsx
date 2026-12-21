@@ -19,12 +19,29 @@ export default function Page() {
       <SiteHeader />
       <main id="main">
         <Hero />
-        <nav aria-label="Portfolio resources" className="flex flex-wrap justify-center gap-x-8 gap-y-2 bg-forest px-4 py-4 text-forest-foreground">
-          <a className="py-3 underline underline-offset-4" href="/photography.html">Photography</a>
-          <a className="py-3 underline underline-offset-4" href="/blog.html">Marketing blog</a>
-          <a className="py-3 underline underline-offset-4" href="/Haider-Ghazala.pdf" download>Download résumé</a>
-          <a className="py-3 underline underline-offset-4" lang="ar" href="/ar.html">العربية</a>
+        <nav aria-label="Portfolio resources" className="flex flex-wrap justify-center gap-x-8 gap-y-1 bg-forest px-4 py-3 text-sm text-forest-foreground">
+          <a className="py-3 hover:underline" href="/photography.html">Photography</a>
+          <a className="py-3 hover:underline" href="/blog.html">Marketing blog</a>
+          <a className="py-3 hover:underline" href="/Haider-Ghazala.pdf" download>Download résumé ↓</a>
         </nav>
+        <section aria-labelledby="brands" className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
+          <h2 id="brands" className="mb-7 text-center text-xs font-semibold uppercase tracking-[.18em] text-ember-ink">Organizations I’ve worked with</h2>
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border md:grid-cols-3">
+            {[
+              ['Visible Owl','LinkedIn strategy','font-sans font-bold tracking-tight','Visible Owl'],
+              ['Coffee & π','Website & local SEO','font-serif italic','Coffee & π'],
+              ['UWC Iraq','Scholarship outreach','font-sans font-black tracking-tight','UWC'],
+              ['Mercy Hands','Bilingual publishing','font-serif font-medium','Women & Agriculture'],
+              ['World Medicine','Packaging design','font-sans font-bold uppercase text-[.75em]','World Medicine'],
+              ['Seventh Sense','Journalism & video','font-serif font-semibold','Seventh Sense Art & Media Productions']
+            ].map(([name,role,style,target])=>(
+              <a key={name} href={'#'+target.toLowerCase().replace(/[^a-z]+/g,'-')} className="group flex min-h-32 flex-col items-center justify-center gap-2 bg-background px-2 py-6 text-center text-primary transition-colors hover:bg-muted focus-visible:outline-offset-[-4px] md:min-h-40">
+                <span className="text-xl leading-tight md:text-3xl"><span className={style}>{name}</span></span>
+                <span className="text-xs text-muted-foreground group-hover:underline md:text-sm">{role}</span>
+              </a>
+            ))}
+          </div>
+        </section>
         <About />
         <FeaturedWork />
         <SupportingProjects />
