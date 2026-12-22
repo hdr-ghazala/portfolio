@@ -16,6 +16,15 @@ export default function Page() {
       >
         Skip to content
       </a>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'ProfilePage', url: 'https://www.ghazalas.com/',
+        mainEntity: {
+          '@type': 'Person', name: 'Haider Ghazala', url: 'https://www.ghazalas.com/',
+          sameAs: ['https://www.linkedin.com/in/hdrghazala/'], knowsLanguage: ['Arabic','English'],
+          alumniOf: ['Arizona State University','University of Baghdad'].map(name => ({'@type':'CollegeOrUniversity',name})),
+          knowsAbout: ['Bilingual communications','Local SEO','Publication design','Digital marketing']
+        }
+      })}} />
       <SiteHeader />
       <main id="main">
         <Hero />
@@ -43,6 +52,21 @@ export default function Page() {
           </div>
         </section>
         <About />
+        <section aria-label="Selected achievements" className="bg-forest text-forest-foreground">
+          <dl className="mx-auto grid max-w-6xl gap-9 px-5 py-12 md:grid-cols-3 md:px-8">
+            {[
+              ['24', 'Newsletter editions', 'Women & Agriculture · 12 in Arabic and 12 in English'],
+              ['20+', 'Packaging and print materials', 'World Medicine · Pharmaceutical packaging, labels and leaflets'],
+              ['2', 'Bachelor’s degrees', 'Journalism in Baghdad and business communication at Arizona State'],
+            ].map(([value, label, context]) => (
+              <div key={label} className="flex flex-col border-l border-ember/60 pl-5">
+                <dt className="mt-2 font-semibold">{label}</dt>
+                <dd className="order-first font-serif text-5xl text-ember">{value}</dd>
+                <dd className="mt-2 text-sm leading-relaxed text-forest-foreground/80">{context}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
         <FeaturedWork />
         <SupportingProjects />
         <Skills />
