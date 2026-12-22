@@ -47,6 +47,7 @@ export function Education() {
                 </li>
               ))}
             </ul>
+            <a href="https://www.credential.net/profile/haiderghazala712282/wallet" className="mt-6 inline-block py-3 font-semibold text-primary underline underline-offset-4">View my credential wallet</a>
           </div>
         </div>
       </div>
