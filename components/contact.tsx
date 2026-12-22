@@ -25,7 +25,7 @@ export function Contact() {
           <Reveal delay={100} className="md:w-1/2">
             <p className="text-lg leading-relaxed text-pretty text-forest-foreground/80">
               {
-                'I\u2019m open to opportunities in communications, digital marketing, and creative work where I can contribute, continue learning, and grow professionally.'
+                'I’m based in Northern Virginia and open to communications and digital marketing roles. Send me a message on LinkedIn to discuss a position or a creative project.'
               }
             </p>
           </Reveal>

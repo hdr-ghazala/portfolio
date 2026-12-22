@@ -4,7 +4,7 @@ import { SectionHeading } from './section-heading'
 
 export function Skills() {
   return (
-    <section aria-labelledby="skills-title" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+    <section id="skills" aria-labelledby="skills-title" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
       <Reveal>
         <SectionHeading id="skills-title" index="03" eyebrow="Skills & Tools" title="What I bring to the work." />
       </Reveal>

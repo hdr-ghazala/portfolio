@@ -99,7 +99,9 @@ export const skills = [
   'Communications strategy',
   'Arabic–English writing & translation',
   'Social media',
-  'SEO',
+  'Local SEO',
+  'Website management',
+  'Accessible document design',
   'Email marketing',
   'Graphic design',
   'Video production',
@@ -116,6 +118,12 @@ export const tools = [
   'WordPress',
   'Wix',
   'Shopify',
+  'Google Analytics',
+  'Google Tag Manager',
+  'Google Business Profile',
+  'Google Ads',
+  'Meta Ads Manager',
+  'Metricool',
 ]
 
 export const degrees = [
@@ -132,6 +140,9 @@ export const degrees = [
 ]
 
 export const recognition = [
+  { title: 'Academic honors', detail: "Arizona State University · Magna cum laude · Dean’s List three times" },
+  { title: 'Digital marketing', detail: 'Digital Marketing & E-commerce and Digital Advertising' },
+  { title: 'Document accessibility', detail: 'Microsoft Word accessibility for document designers and creating accessible PDFs' },
   {
     title: 'ASU Global Career Accelerator',
     detail: 'E-Commerce Specialist, Digital Ads Specialist, and Intercultural Skills',
