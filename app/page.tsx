@@ -22,7 +22,7 @@ export default function Page() {
         <nav aria-label="Portfolio resources" className="flex flex-wrap justify-center gap-x-8 gap-y-1 bg-forest px-4 py-3 text-sm text-forest-foreground">
           <a className="py-3 hover:underline" href="/photography.html">Photography</a>
           <a className="py-3 hover:underline" href="/blog.html">Marketing blog</a>
-          <a className="py-3 hover:underline" href="/Haider-Ghazala.pdf" download>Download résumé ↓</a>
+          <a className="py-3 hover:underline" href="https://www.credential.net/profile/haiderghazala712282/wallet">View credentials</a>
         </nav>
         <section aria-labelledby="brands" className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
           <h2 id="brands" className="mb-7 text-center text-xs font-semibold uppercase tracking-[.18em] text-ember-ink">Organizations I’ve worked with</h2>
