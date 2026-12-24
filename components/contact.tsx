@@ -42,13 +42,10 @@ export function Contact() {
             </a>
             <a
               href={PORTFOLIO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-forest-foreground/30 px-7 text-sm font-medium transition-colors hover:border-ember hover:text-ember"
             >
               <FolderOpen className="size-4" aria-hidden />
-              Full Portfolio
-              <span className="sr-only">(opens in a new tab)</span>
+              Public Portfolio
             </a>
           </Reveal>
         </div>
