@@ -19,16 +19,13 @@ export function SupportingProjects() {
           <Reveal delay={80}>
             <a
               href={PORTFOLIO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-sm border-b border-primary/40 pb-1 text-sm font-medium text-primary transition-colors hover:border-ember-ink hover:text-ember-ink"
             >
-              Full Portfolio
+              Public Portfolio
               <ArrowUpRight
                 className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
                 aria-hidden
               />
-              <span className="sr-only">(opens in a new tab)</span>
             </a>
           </Reveal>
         </div>

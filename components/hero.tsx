@@ -50,10 +50,10 @@ export function Hero() {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
-                href="#work"
+                href="/public-portfolio.html"
                 className="group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-ember px-7 text-sm font-semibold text-accent-foreground transition-colors hover:bg-forest-foreground"
               >
-                View My Work
+                Public Portfolio
                 <ArrowDown
                   className="size-4 transition-transform group-hover:translate-y-0.5 motion-reduce:transition-none"
                   aria-hidden
