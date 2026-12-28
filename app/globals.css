@@ -119,3 +119,25 @@
  header button, header nav a {min-height:44px}
  section {scroll-margin-top:5rem}
 }
+
+/* Keep touch targets stationary throughout loading and scrolling. */
+@media (max-width: 767px), (any-pointer: coarse) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  a, button, summary { touch-action: manipulation; }
+  a > svg, button > svg { pointer-events: none; }
+  #mobile-nav { max-height: calc(100dvh - 57px); overflow-y: auto; }
+}
+@media (max-width: 767px) {
+  #top a[href*="linkedin.com"] { display: none; }
+  #top a[href="/public-portfolio.html"], #contact a {
+    width: 100%; min-height: 56px; height: auto; padding-block: 12px;
+  }
+  #contact .reveal:has(> a[href="/public-portfolio.html"]) {
+    flex-direction: column; gap: 24px;
+  }
+  #contact a[href="/public-portfolio.html"] { order: -1; }
+  main a[href="/public-portfolio.html"] { min-height: 52px; align-items: center; }
+  main nav[aria-label="Portfolio resources"] { gap: 12px 20px; }
+  main nav[aria-label="Portfolio resources"] a { padding: 14px 10px; }
+}
