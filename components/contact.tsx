@@ -3,6 +3,7 @@ import { LINKEDIN_URL, PORTFOLIO_URL } from '@/lib/links'
 import { Monogram } from './monogram'
 import { Reveal } from './reveal'
 
+
 export function Contact() {
   return (
     <section aria-labelledby="contact-title" id="contact" className="bg-forest text-forest-foreground">
@@ -25,9 +26,15 @@ export function Contact() {
           <Reveal delay={100} className="md:w-1/2">
             <p className="text-lg leading-relaxed text-pretty text-forest-foreground/80">
               {
-                'I’m based in Northern Virginia and open to communications and digital marketing roles. Send me a message on LinkedIn to discuss a position or a creative project.'
+                'I’m based in Northern Virginia and open to communications and digital marketing roles. Email me or connect on LinkedIn to discuss a role or creative project.'
               }
             </p>
+            <a
+              href="mailto:haider@ghazalas.com"
+              className="mt-3 inline-flex min-h-11 items-center text-lg font-semibold text-ember underline underline-offset-4 hover:text-forest-foreground"
+            >
+              haider@ghazalas.com
+            </a>
           </Reveal>
           <Reveal delay={180} className="flex flex-col gap-3 sm:flex-row">
             <a
